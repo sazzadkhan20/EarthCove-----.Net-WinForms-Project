@@ -1,0 +1,9 @@
+Novoair
+Main Domestic Routes:
+
+Dhaka (DAC) to Chittagong (CGP): Approx. 1 hour.
+Dhaka (DAC) to Sylhet (ZYL): Approx. 45 minutes.
+Dhaka (DAC) to Rajshahi (RJH): Approx. 45 minutes.
+Dhaka (DAC) to Barisal (BZL): Approx. 1 hour.
+Dhaka (DAC) to Cox’s Bazar (CXB): Approx. 1 hour.
+Aircraft Type: ATR 72 for regional flights.

@@ -1,0 +1,9 @@
+Biman Bangladesh Airlines
+Main Domestic Routes:
+
+Dhaka (DAC) to Chittagong (CGP): Approx. 1 hour.
+Dhaka (DAC) to Sylhet (ZYL): Approx. 45 minutes.
+Dhaka (DAC) to Rajshahi (RJH): Approx. 45 minutes.
+Dhaka (DAC) to Barisal (BZL): Approx. 1 hour.
+Dhaka (DAC) to Jessore (JSR): Approx. 45 minutes.
+Aircraft Type: ATR 72, Dash 8 for regional routes.
