@@ -121,32 +121,22 @@ Database Layer (SQL Server)
 
 ## 👥 Development Team
 
-### 🎯 Project Leadership & Development
-**Md. Sazzad Khan**  
-*Project Lead, Full Stack Developer, Database Design*
-- Overall project architecture and coordination
-- Core backend development in C#
-- Database schema design and optimization
-- System integration and deployment
-- Code review and quality assurance
+### Team Contributions & Responsibilities
 
-### 🎨 Frontend & Data Management
-**Saiful Islam Oni**  
-*Front-end Developer & Database Operator*
-- WinForms UI design and implementation
-- User experience optimization
-- Database operations and maintenance
-- Data validation and integrity checks
-- Client-side functionality development
+| Team Member | Role | Key Responsibilities |
+|-------------|------|---------------------|
+| **Md. Sazzad Khan** | Project Lead, Full Stack Developer, Database Design | • Overall project architecture and coordination<br>• Core backend development in C#<br>• Database schema design and optimization<br>• System integration and deployment<br>• Code review and quality assurance |
+| **Saiful Islam Oni** | Front-end Developer & Database Operator | • WinForms UI design and implementation<br>• User experience optimization<br>• Database operations and maintenance<br>• Data validation and integrity checks<br>• Client-side functionality development |
+| **Sadman Sakib** | Tester & Server Handler | • Comprehensive testing strategies<br>• Bug tracking and resolution<br>• Server configuration and maintenance<br>• Performance optimization<br>• User acceptance testing |
 
-### 🔧 Quality Assurance & Infrastructure
-**Sadman Sakib**  
-*Tester & Server Handler*
-- Comprehensive testing strategies
-- Bug tracking and resolution
-- Server configuration and maintenance
-- Performance optimization
-- User acceptance testing
+### Project Timeline & Milestones
+| Phase | Duration | Key Deliverables | Lead Contributor |
+|-------|----------|------------------|------------------|
+| **Planning & Design** | Week 1-2 | Requirement Analysis, Database Design | Md. Sazzad Khan |
+| **Core Development** | Week 3-6 | Backend API, Database Implementation | All Team Members |
+| **UI/UX Development** | Week 4-7 | WinForms Interface, User Experience | Saiful Islam Oni |
+| **Testing & QA** | Week 7-8 | Bug Fixes, Performance Testing | Sadman Sakib |
+| **Deployment** | Week 9 | Final Deployment, Documentation | Md. Sazzad Khan |
 
 ## 📥 Installation Guide
 
